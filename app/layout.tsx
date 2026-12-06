@@ -14,8 +14,13 @@ const inter = Outfit({
 
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
-  title: site.title,
+  title: site.metaTitle,
   description: site.description,
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: { index: true, follow: true, 'max-snippet': -1, 'max-image-preview': 'large' },
+  },
   authors: [{ name: site.name, url: site.url }],
   themeColor: '#0a0a0a',
   alternates: { canonical: '/' },

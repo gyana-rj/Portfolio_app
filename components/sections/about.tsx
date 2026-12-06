@@ -2,23 +2,26 @@ import { Reveal } from '@/components/motion/reveal';
 
 const skills = [
   {
-    label: 'Frontend',
-    body: 'Next.js, React, TypeScript, Tailwind CSS, HTML5, CSS3',
+    label: 'Frontend & Mobile',
+    body: 'ReactJS, Next.js, React Native, TypeScript, JavaScript, Redux, Zustand, HTML5, CSS3, Tailwind CSS',
   },
   {
     label: 'Backend',
-    body: 'Node.js, Express.js, REST APIs, WebSockets, Turborepo',
-  },
-  { label: 'Data', body: 'PostgreSQL, MongoDB, Prisma ORM, Drizzle ORM' },
-  {
-    label: 'Infrastructure',
-    body: 'AWS EC2/S3, Auto Scaling Groups, Docker, Linux, Nginx, GitHub Actions CI/CD',
+    body: 'Node.js, Express.js, REST APIs, WebSockets, JWT Authentication, Python (working knowledge)',
   },
   {
-    label: 'Monitoring',
-    body: 'Prometheus, Grafana, New Relic — metrics, dashboards, and alerting',
+    label: 'Databases & ORM',
+    body: 'PostgreSQL, MySQL, MongoDB, Relational Schema Design, SQL Query Optimization, Prisma, Drizzle',
   },
-  { label: 'Fundamentals', body: 'Data structures, algorithms, problem solving' },
+  {
+    label: 'DevOps & Monitoring',
+    body: 'Docker, Linux, Nginx, AWS (EC2, S3, Auto Scaling), GitHub Actions, Sentry, Prometheus, Grafana, New Relic',
+  },
+  {
+    label: 'Core CS Foundations',
+    body: 'Data Structures & Algorithms, OOP, DBMS, Operating Systems, Computer Networks',
+  },
+  { label: 'Languages', body: 'C++, TypeScript, JavaScript, SQL, C, Java' },
 ];
 
 const strong = 'font-semibold text-foreground';
@@ -31,12 +34,6 @@ export function About() {
           <h2 className="label">about me.</h2>
           <ul className="mt-6 space-y-3 text-muted-foreground">
             {[
-              <>
-                Final-year <span className={strong}>Computer Engineering</span>{' '}
-                student (Class of 2027) focused on{' '}
-                <span className={strong}>scalable backend architectures</span>{' '}
-                and seamless user experiences.
-              </>,
               <>
                 Graduate of the{' '}
                 <span className={strong}>
@@ -68,7 +65,7 @@ export function About() {
             {skills.map((s) => (
               <div
                 key={s.label}
-                className="grid gap-1 py-3.5 sm:grid-cols-[9rem_1fr] sm:gap-6"
+                className="grid gap-1 py-3.5 sm:grid-cols-[11rem_1fr] sm:gap-6"
               >
                 <dt className="text-[15px] font-medium">{s.label}:</dt>
                 <dd className="text-[15px] text-muted-foreground">{s.body}</dd>

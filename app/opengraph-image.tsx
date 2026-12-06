@@ -27,7 +27,7 @@ export default function OpengraphImage() {
           {site.name}
         </div>
         <div style={{ fontSize: 40, color: '#d4d4d8', marginTop: 24 }}>
-          Full-Stack Developer
+          {site.roleLine}
         </div>
         <div style={{ fontSize: 28, color: '#a1a1aa', marginTop: 40 }}>
           Next.js · Node.js · TypeScript · PostgreSQL · AWS
